@@ -10,8 +10,6 @@ After you download and install VMware on your system, you will then be required 
 
 Once the Kali Linux Purple ISO file is downloaded, open VMware on your system. Here, I am using VMware Workstation Pro on Windows, which you can open from the Start menu:
 
-<img width="785" height="638" alt="image" src="https://github.com/user-attachments/assets/7636f2fd-0f1e-4fc5-a291-3d85506308fe" /> <br>
-
 After running the VMware application, use the following steps to install Kali Linux Purple on VMware:
 
 Step 1: First, create a new Virtual Machine on VMware:
@@ -20,7 +18,7 @@ Step 1: First, create a new Virtual Machine on VMware:
 Step 2: Then go with the Typical (recommended) option:
 <img width="650" height="540" alt="image" src="https://github.com/user-attachments/assets/0be318b5-539a-4be8-a896-8e4eedcda075" />
 
-Step 3: Now, select the Installer disk image file (iso) option and load the downloaded Kali Linux Purple ISO file in VMware from the system using the Browse button:
+Step 3: Select Installer disk image file (iso), then browse to and load your downloaded Kali Linux Purple ISO:
 <img width="709" height="613" alt="image" src="https://github.com/user-attachments/assets/a869febf-3fb5-4f37-b47e-3f946ce2a433" />
 
 Step 4: After loading the ISO file, move toward the next step:
@@ -35,7 +33,7 @@ Step 6: Choose the Virtual Machine name and the location where to save the Kali 
 Step 7: Specify the disk capacity for Kali Linux Purple, it is advised to use at least 20GB of disk space for Linux systems:
 <img width="716" height="619" alt="image" src="https://github.com/user-attachments/assets/ab8ad996-dc5a-441c-a99c-6effa5b108cf" />
 
-Step 8: You can also customize your settings for Kali Linux Purple by using the Customize Hardware option, or clicking the Finish button to complete the process:
+Step 8: You can customize hardware settings or click Finish to proceed with defaults:
 <img width="726" height="640" alt="image" src="https://github.com/user-attachments/assets/2290f1db-39c4-4968-8bd4-f53b5ef87794" />
 
 Step 9: Now, power on your Kali Linux Purple machine using the Power on this virtual machine option:
@@ -102,5 +100,6 @@ Step 28: The process will then take some time to finish the installation, wait u
 <img width="798" height="596" alt="image" src="https://github.com/user-attachments/assets/0ab9b198-66de-44c4-a1d8-9e7be415dc28" />
 
 Step 29: Enter your username and password that you have created earlier for Kali Linux Purple:
+<img width="913" height="674" alt="image" src="https://github.com/user-attachments/assets/1d04e2b2-86c6-471d-a2a8-1c2c716103a7" />
 
 Once the correct information is entered, you will see the Kali Linux Purple desktop environment on VMware. It ensures that you have successfully installed Kali Linux Purple on VMware:
