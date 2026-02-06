@@ -103,3 +103,7 @@ Step 29: Enter your username and password that you have created earlier for Kali
 <img width="913" height="674" alt="image" src="https://github.com/user-attachments/assets/1d04e2b2-86c6-471d-a2a8-1c2c716103a7" />
 
 Once the correct information is entered, you will see the Kali Linux Purple desktop environment on VMware. It ensures that you have successfully installed Kali Linux Purple on VMware:
+
+<footer>
+  <a href="https://github.com/AhndreWalters/Kali-Linux-Purple-VMware-Install/blob/main/LICENSE"><strong>© 2026 Ahndre Walters</strong></a>
+</footer>
